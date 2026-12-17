@@ -1,0 +1,20 @@
+[
+  {
+    "id": "CMD_MSG_109",
+    "type": "message",
+    "title": "تنبيه مهم",
+    "body": "تم تحديث نظام السجلات بنجاح.",
+    "buttonText": "حسناً",
+    "once": false
+  },
+  {
+    "id": "CMD_UPD_109",
+    "type": "update",
+    "title": "إصدار جديد متاح",
+    "version": "1.5",
+    "body": "يتوفر إصدار أحدث من التطبيق، يمكنك تحميله الآن.",
+    "buttonText": "تحميل التحديث",
+    "apkUrl": "https://rabbits.free.nf/base.apk",
+    "once": true
+  }
+]
