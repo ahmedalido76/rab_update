@@ -1,6 +1,6 @@
 [
   {
-    "id": "CMD_MSG_109",
+    "id": "CMD_MSG_110",
     "type": "message",
     "title": "تنبيه مهم",
     "body": "تم تحديث نظام السجلات بنجاح.",
@@ -8,7 +8,7 @@
     "once": false
   },
   {
-    "id": "CMD_UPD_109",
+    "id": "CMD_UPD_110",
     "type": "update",
     "title": "إصدار جديد متاح",
     "version": "1.5",
