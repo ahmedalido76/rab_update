@@ -9,7 +9,7 @@
   },
   {
     "id": "CMD_UPD_110",
-    "type": "update",
+    "type": "disable-update",
     "title": "إصدار جديد متاح",
     "version": "1.5",
     "body": "يتوفر إصدار أحدث من التطبيق، يمكنك تحميله الآن.",
