@@ -1,6 +1,6 @@
 [
   {
-    "id": "CMD_MSG_120",
+    "id": "CMD_MSG_121",
     "type": "message",
     "title": " تحديث ",
     "body": " التحديث الجديد الأكبر!
@@ -25,7 +25,7 @@ fb.com/rabbitsrecords",
     "once": true
   },
   {
-    "id": "CMD_UPD_120",
+    "id": "CMD_UPD_121",
     "type": "update",
     "title": "إصدار جديد متاح",
     "version": "1.0.98",
