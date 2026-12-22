@@ -1,8 +1,8 @@
 [
   {
     "id": "CMD_MSG_119",
-    "type": "disable-message",
-    "title": " دعاء ",
+    "type": "message",
+    "title": " تحديث ",
     "body": " التحديث الجديد الأكبر!
 برنامج سجلات مزرعة الأرانب
 الإمكانيات الجديدة لمربي الأرانب
@@ -26,9 +26,9 @@ fb.com/rabbitsrecords",
   },
   {
     "id": "CMD_UPD_110",
-    "type": "disable-update",
+    "type": "update",
     "title": "إصدار جديد متاح",
-    "version": "1.5",
+    "version": "1.0.98",
     "body": "يتوفر إصدار أحدث من التطبيق، يمكنك تحميله الآن.",
     "buttonText": "تحميل التحديث",
     "apkUrl": "https://rabbits.free.nf/base.apk",
