@@ -11,7 +11,7 @@
     "id": "CMD_UPD_122",
     "type": "update",
     "title": "إصدار جديد متاح",
-    "version": "1.0.99",
+    "version": "1.1.7",
     "body": "يتوفر إصدار أحدث من التطبيق، يمكنك تحميله الآن.",
     "buttonText": "تحميل التحديث",
     "apkUrl": "https://rabbits.free.nf/base.apk",
