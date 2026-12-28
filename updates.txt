@@ -15,6 +15,6 @@
     "body": "يتوفر إصدار أحدث .. بعد التحميل ستجده بالاشعارات لتثبيته.",
     "buttonText": "تحميل التحديث",
     "apkUrl": "https://rabbits.free.nf/base.apk",
-    "once": true
+    "once": false
   }
 ]
