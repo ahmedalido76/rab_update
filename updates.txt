@@ -8,13 +8,13 @@
     "once": true
   },
   {
-    "id": "CMD_UPD_125",
-    "type": "disable_update",
+    "id": "CMD_UPD_126",
+    "type": "update",
     "title": "إصدار جديد متاح",
-    "version": "1.1.9",
+    "version": "1.1.10",
     "body": "يتوفر إصدار أحدث .. بعد التحميل ستجده بالاشعارات لتثبيته.",
     "buttonText": "تحميل التحديث",
-    "apkUrl": "https://rabbits.free.nf/base.apk",
+    "apkUrl": "https://rabbits.free.nf/base_update.apk",
     "once": true
   }
 ]
