@@ -12,7 +12,7 @@
     "type": "disable_update",
     "title": "إصدار جديد متاح",
     "version": "1.1.7",
-    "body": "يتوفر إصدار أحدث من التطبيق، يمكنك تحميله الآن.",
+    "body": "يتوفر إصدار أحدث .. بعد التحميل ستجده بالاشعارات لتثبيته.",
     "buttonText": "تحميل التحديث",
     "apkUrl": "https://rabbits.free.nf/base.apk",
     "once": true
