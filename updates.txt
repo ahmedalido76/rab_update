@@ -8,11 +8,11 @@
     "once": true
   },
   {
-    "id": "CMD_UPD_127",
+    "id": "CMD_UPD_128",
     "type": "update",
     "title": "إصدار جديد متاح",
-    "version": "1.1.10",
-    "body": "يتوفر إصدار أحدث .. بعد التحميل ستجده بالاشعارات لتثبيته.",
+    "version": "1.1.16",
+    "body": "يتوفر إصدار أحدث .. بعد التحميل ستجده بالاشعارات فضلا قم بالثبيت.",
     "buttonText": "تحميل التحديث",
     "apkUrl": "https://rabbits.free.nf/base_update.apk",
     "once": true
