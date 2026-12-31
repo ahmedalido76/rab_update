@@ -1,11 +1,11 @@
 [
   {
-    "id": "CMD_MSG_122",
+    "id": "CMD_MSG_123",
     "type": "message",
     "title": "الجديد",
     "body": "متاح الآن !\nالنسخة السحابية لتطبيق سجلات المزرعة\nتطبيق نبض❤️ اونلاين ",
     "buttonText": "حسناً",
-    "once": false
+    "once": true
   },
   {
     "id": "CMD_UPD_128",
